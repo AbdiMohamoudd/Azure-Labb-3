@@ -1,0 +1,34 @@
+### 1. Skapa ett item
+POST http://localhost:7071/api/items
+Content-Type: application/json
+
+{
+  "title": "Min första uppgift",
+  "completed": false
+}
+
+###
+
+### 2. Hämta alla items
+GET http://localhost:7071/api/items
+
+###
+
+### 3. Hämta ett specifikt item
+GET http://localhost:7071/api/items/1
+
+###
+
+### 4. Uppdatera ett item
+PUT http://localhost:7071/api/items/1
+Content-Type: application/json
+
+{
+  "title": "Uppdaterad uppgift",
+  "completed": true
+}
+
+###
+
+### 5. Ta bort ett item
+DELETE http://localhost:7071/api/items/1
